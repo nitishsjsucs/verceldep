@@ -202,7 +202,7 @@ function ageRangeToNumeric(range: string): number {
   return mapping[range] || 45;
 }
 
-function generateScoutDataRecord(location: typeof californiaLocations[0]): any {
+function generateScoutDataRecord(location: typeof usLocations[0]): any {
   const firstName = randomChoice(firstNames);
   const lastName = randomChoice(lastNames);
   const ageRange = generateAgeRange();
